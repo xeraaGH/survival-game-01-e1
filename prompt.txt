@@ -1,0 +1,1 @@
+Make the best survival game you can. It runs in a desktop browser from static files with no network request, played with keyboard and mouse, and it is original and complete, shown in its screenshots: a character on a world with day and night, health and hunger readouts, a small inventory, something gathered and something built, and a threat on screen.
